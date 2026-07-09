@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- La API pública de Mercado Público se documenta históricamente sobre HTTP.
+         Se permite tráfico en claro únicamente para ese dominio. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">api.mercadopublico.cl</domain>
+        <domain includeSubdomains="true">apipre.mercadopublico.cl</domain>
+    </domain-config>
+</network-security-config>
